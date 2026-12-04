@@ -10,6 +10,7 @@
 2. ตั้งค่าเซิร์ฟเวอร์ที่ต้องการทดสอบใน `config/servers.json`
 3. รันคำสั่ง:
    ```bash
+   cd monitor
    docker-compose up -d
    http://localhost:8080
 <img width="957" height="1030" alt="Screenshot 2026-12-04 143409" src="https://github.com/user-attachments/assets/2d71c537-2d81-4898-97fe-752ac63746c1" />
